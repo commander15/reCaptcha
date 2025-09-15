@@ -2,10 +2,11 @@
   <head>
     <title>reCAPTCHA</title>
     <script src="https://www.google.com/recaptcha/api.js" async defer></script>
+    <script src="script.js"></script>
   </head>
-  <body>
+  <body onload="clearCookie('_GRECAPTCHA')">
     <p><b><i>reCaptcha</b></i> by <b>Amadou Benjamain</b></p>
-    <form action="?" method="POST">
+    <form action="#" method="GET">
       <div class="g-recaptcha" data-sitekey="6LchMMorAAAAALSi4cS-0rhWOxupmqMYl63sntWF"></div>
       <br/>
       <input type="submit" value="Submit">
